@@ -1,0 +1,7 @@
+[Sound Theme]
+Name=Mars ● Belén
+Comment=Recorded instruments in one key, from the Mars project
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

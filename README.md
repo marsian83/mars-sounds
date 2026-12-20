@@ -10,9 +10,9 @@ Part of [Mars](https://github.com/marsian83/mars) · Website at [getmars.dev](ht
 
 </div>
 
-Each folder is a sound theme that follows the freedesktop.org sound theme spec. Mars lists them first in Settings > Sounds, as Mars ● and the theme's name. Any desktop that reads sound themes can use them too: copy a folder into `~/.local/share/sounds/`.
+Each folder is a sound theme that follows the freedesktop.org sound theme spec. Mars lists them first in Settings > Sounds, as Mars · and the theme's name. Any desktop that reads sound themes can use them too: copy a folder into `~/.local/share/sounds/`.
 
-## Mars ● Belén
+## Mars · Belén
 
 Vibraphone, marimba, kalimba, harp, hand chimes and singing glass, all tuned to G and played in one small room. Every sound is short and quiet, and its shape says what happened.
 

@@ -30,7 +30,7 @@ Vibraphone, marimba, kalimba, harp, hand chimes and singing glass, all tuned to 
 | `dialog-error` | Error | One low harp G, said twice |
 | `bell` | Bell | A short, dark bell that holds still |
 | `desktop-login` | Login | Three rising fifths on singing glass |
-| `phone-incoming-call` | Call | A harp tune with a bass line, eight seconds |
+| `phone-incoming-call` | Call | A harp tune with a bass line, seven seconds |
 
 Unplugging power and connecting or removing a device play nothing, on purpose.
 
